@@ -1,0 +1,165 @@
+* {
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0px;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    padding: 10px;
+}
+
+nav {
+    background-color: cornflowerblue;
+    color:blue;
+    padding: 15px 30px;
+    top: 0;
+    left: 0;
+    width: 100%;
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    position: fixed;
+    box-sizing: border-box;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    color:rgb(126, 30, 49);
+}
+
+body {
+    margin: 50px;
+    background-color:rgb(49, 49, 49);
+    background-image:url("../../img/yokaiwatchguidebackground.png");    
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: cover;
+    padding: 4%;
+}
+
+p {
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color:aliceblue;
+    padding:5px;
+}
+
+h1 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    text-align: center;
+    color:rgb(250, 45, 45);
+    padding:5px;
+}
+
+h2 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    text-align: center;
+    color:rgb(255, 45, 45);
+    padding: 5px;
+}
+
+h3 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    color:aliceblue;
+    padding: 5px;
+}
+
+#Nathan {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+#Whisper {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+#Jibanyan {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+#Interrogacion {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    gap: 20px;
+}
+
+#ykw1 {
+    background-color: #8ffbff;
+    margin: 20px;   
+    padding: 20px;
+    border-radius: 15px;
+    outline-style: dotted;
+    h3 {
+        color:blue;
+    }
+    p {
+        color:black;
+    }
+}
+
+#ykw2 {
+    background-color:rgb(255, 175, 77);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    outline-style: dotted;
+    h3 {
+        color:rgb(187, 51, 1);
+    }
+    p {
+        color:black;
+    }
+}
+
+#ykw3 {
+    background-color:rgb(180, 255, 105);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    outline-style: dotted;
+    h3 {
+        color:darkgreen;
+    }
+    p {
+        color:black;
+    }
+}
+
+#ykw4 {
+    background-color:rgb(181, 102, 255);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    outline-style: dotted;
+    h3 {
+        color:darkblue;
+    }
+    p {
+        color:black;
+    }
+}

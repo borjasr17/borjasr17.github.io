@@ -1,0 +1,39 @@
+body {
+    margin: 50px;
+    background-color:rgb(49, 49, 49);
+    background-image:url("../../img/images-ykw4/yokaiwatch4background2.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: cover;
+}
+
+p {
+    font-family: "Figtree", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    color:aliceblue;
+}
+
+h1 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    text-align: center;
+    color:rgb(103, 0, 199);
+}
+
+h2 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    text-align: center;
+    color:rgb(103, 0, 199); 
+}
+
+h3 {
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal; 
+    color:aliceblue;
+}
