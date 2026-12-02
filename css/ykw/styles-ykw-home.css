@@ -16,23 +16,26 @@ img {
 }
 
 nav {
-    background-color: cornflowerblue;
-    color:blue;
-    padding: 15px 30px;
+    position: fixed;
     top: 0;
     left: 0;
     width: 100%;
-    gap: 20px;
-    display: flex;
-    flex-wrap: wrap;
-    position: fixed;
-    box-sizing: border-box;
-    top: 0;
     z-index: 1000;
+    background-color: cornflowerblue;
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 nav a {
     color:rgb(126, 30, 49);
+    text-decoration: none;
+    font-weight: 600;
+    color: aliceblue;
+    text-decoration: underline;
 }
 
 body {
@@ -41,8 +44,8 @@ body {
     background-image:url("../../img/yokaiwatchguidebackground.png");    
     background-repeat: no-repeat;
     background-size: cover;
-    background-position: cover;
-    padding: 4%;
+    background-position: center;
+    padding: 80px 20px 40px 20px;
 }
 
 p {
@@ -54,30 +57,33 @@ p {
     padding:5px;
 }
 
-h1 {
+h1, h2, h3 {
     font-family: "Changa One", sans-serif;
     font-weight: 400;
-    font-style: normal; 
+    font-style: normal;
+}
+
+h1 {
     text-align: center;
     color:rgb(250, 45, 45);
     padding:5px;
 }
 
 h2 {
-    font-family: "Changa One", sans-serif;
-    font-weight: 400;
-    font-style: normal; 
     text-align: center;
     color:rgb(255, 45, 45);
     padding: 5px;
 }
 
 h3 {
-    font-family: "Changa One", sans-serif;
-    font-weight: 400;
-    font-style: normal; 
     color:aliceblue;
     padding: 5px;
+}
+
+@media (max-width: 768px) {
+    #Introduction, #Nathan, #Whisper, #Jibanyan, #Interrogacion, #ykw1, #ykw2, #ykw3, #ykw4 {    
+        flex-direction: column;
+    }
 }
 
 #Nathan {
