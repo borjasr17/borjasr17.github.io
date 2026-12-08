@@ -41,7 +41,7 @@ nav a {
 body {
     margin: 50px;
     background-color:rgb(49, 49, 49);
-    background-image:url("../../img/yokaiwatchguidebackground.png");    
+    background-image:url("../../img/images-ykw/yokaiwatchguidebackground.png");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -64,12 +64,14 @@ h1, h2, h3 {
 }
 
 h1 {
+    background-color: #fdbcbc;
     text-align: center;
     color:rgb(250, 45, 45);
     padding:5px;
 }
 
 h2 {
+    background-color: #fdbcbc;
     text-align: center;
     color:rgb(255, 45, 45);
     padding: 5px;
@@ -115,7 +117,7 @@ h3 {
 }
 
 #ykw1 {
-    background-color: #8ffbff;
+    background: linear-gradient(180deg, #8ffbff, #539294);
     margin: 20px;   
     padding: 20px;
     border-radius: 15px;
@@ -129,7 +131,7 @@ h3 {
 }
 
 #ykw2 {
-    background-color:rgb(255, 175, 77);
+    background: linear-gradient(180deg, rgb(255, 175, 77), rgb(179, 122, 53));
     margin: 20px;
     padding: 20px;
     border-radius: 15px;
@@ -143,7 +145,7 @@ h3 {
 }
 
 #ykw3 {
-    background-color:rgb(180, 255, 105);
+    background: linear-gradient(180deg, rgb(180, 255, 105), rgb(110, 156, 64)); 
     margin: 20px;
     padding: 20px;
     border-radius: 15px;
@@ -157,7 +159,21 @@ h3 {
 }
 
 #ykw4 {
-    background-color:rgb(181, 102, 255);
+    background: linear-gradient(180deg, rgb(181, 102, 255), rgb(113, 64, 160));
+    margin: 20px;
+    padding: 20px;
+    border-radius: 15px;
+    outline-style: dotted;
+    h3 {
+        color:darkblue;
+    }
+    p {
+        color:black;
+    }
+}
+
+#ykwb1 {
+    background:linear-gradient(135deg, #fc442b, #38b6ff);
     margin: 20px;
     padding: 20px;
     border-radius: 15px;
